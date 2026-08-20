@@ -1,0 +1,22 @@
+{
+  "name": "tsforge-marketplace",
+  "owner": {
+    "name": "TSForge maintainers"
+  },
+  "version": "0.1.0",
+  "description": "Marketplace for the TSForge research-skill plugin — time-series forecasting research methodology for AI coding agents.",
+  "plugins": [
+    {
+      "name": "tsforge",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Headroom mapping, mechanism falsification, performance excavation, evidence arbitration, and model-mechanism analysis for time-series forecasting research.",
+      "keywords": [
+        "time-series",
+        "forecasting",
+        "research",
+        "research-methodology"
+      ]
+    }
+  ]
+}

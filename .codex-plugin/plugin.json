@@ -1,0 +1,16 @@
+{
+  "name": "tsforge",
+  "version": "0.1.0",
+  "description": "Research skills for turning time-series forecasting ideas into rigorously validated, SOTA-grade methods. The search unit is a mechanism, not a hyperparameter.",
+  "author": "TSForge maintainers",
+  "homepage": "https://github.com/dunzane/TSForge",
+  "repository": "https://github.com/dunzane/TSForge",
+  "license": "MIT",
+  "skills": "../skills/",
+  "keywords": [
+    "time-series",
+    "forecasting",
+    "research",
+    "research-methodology"
+  ]
+}
